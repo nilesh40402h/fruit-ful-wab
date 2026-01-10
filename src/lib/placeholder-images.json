@@ -44,8 +44,8 @@
     },
     {
       "id": "kiwi-1",
-      "description": "Sliced kiwi fruit.",
-      "imageUrl": "https://images.unsplash.com/photo-1618897996318-5a901fa6ca71?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxraXdpfGVufDB8fHx8MTc2ODMxODQ3Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "description": "Sliced kiwi fruit against a bright background.",
+      "imageUrl": "https://images.unsplash.com/photo-1585058723465-4d334ab3c93a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxzbGljZWQlMjBraXdpJTIwZnJ1aXR8ZW58MHx8fHwxNzY4MzE4NDcyfDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "sliced kiwi"
     },
     {
@@ -62,15 +62,15 @@
     },
     {
       "id": "watermelon-1",
-      "description": "A slice of watermelon.",
-      "imageUrl": "https://images.unsplash.com/photo-1589984662646-e7b2e4962f18?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHx3YXRlcm1lbG9ufGVufDB8fHx8MTc2ODMxMDIyNnww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "slice watermelon"
+      "description": "Slices of watermelon on a wooden board.",
+      "imageUrl": "https://images.unsplash.com/photo-1600271813184-a82586038344?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxzbGljZWQlMjB3YXRlcm1lbG9ufGVufDB8fHx8MTc2ODMxMDIyNnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "sliced watermelon"
     },
     {
       "id": "guava-1",
-      "description": "Fresh guavas on a plate.",
-      "imageUrl": "https://images.unsplash.com/photo-1643252562478-a69192e47228?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxndWF2YSUyMGZydWl0fGVufDB8fHx8MTc2ODMwODQwNHww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "fresh guava"
+      "description": "Fresh guavas, with one sliced to show the pink inside.",
+      "imageUrl": "https://images.unsplash.com/photo-1625862431535-13040b129759?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxzbGljZWQlMjBwaW5rJTIwZ3VhdmF8ZW58MHx8fHwxNzY4OTU5Njc5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "sliced guava"
     }
   ]
 }
