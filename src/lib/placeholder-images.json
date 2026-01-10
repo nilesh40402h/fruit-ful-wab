@@ -61,22 +61,16 @@
       "imageHint": "purple grapes"
     },
     {
-      "id": "blueberry-1",
-      "description": "A bowl of fresh blueberries.",
-      "imageUrl": "https://images.unsplash.com/photo-1584459853781-6e4ed51deebf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxmcmVzaCUyMGJsdWViZXJyaWVzfGVufDB8fHx8MTc2ODA1MzkwNXww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "fresh blueberries"
-    },
-    {
-      "id": "peach-1",
-      "description": "A ripe peach.",
-      "imageUrl": "https://images.unsplash.com/photo-1568584711611-4dfa4cd196f1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxyaXBlJTIwcGVhY2h8ZW58MHx8fHwxNzY4MDQ3OTg1fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "ripe peach"
-    },
-    {
       "id": "watermelon-1",
       "description": "A slice of watermelon.",
       "imageUrl": "https://images.unsplash.com/photo-1692024427699-394c2e19d101?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxzbGljZSUyMHdhdGVybWVsb258ZW58MHx8fHwxNzY4MDUzOTA1fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "slice watermelon"
+    },
+    {
+      "id": "guava-1",
+      "description": "Fresh guavas on a plate.",
+      "imageUrl": "https://images.unsplash.com/photo-1616651268463-a03553270914?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxmcmVzaCUyMGd1YXZhfGVufDB8fHx8MTc2ODI3ODQyNnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "fresh guava"
     }
   ]
 }

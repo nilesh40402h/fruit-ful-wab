@@ -37,7 +37,7 @@ export function CartItem({ item }: CartItemProps) {
         <Link href={`/fruits/${item.fruit.id}`} className="font-semibold hover:underline">
           {item.fruit.name}
         </Link>
-        <p className="text-sm text-muted-foreground">{formatPrice(item.fruit.price)}</p>
+        <p className="text-sm text-muted-foreground">{formatPrice(item.fruit.price, item.fruit.unit)}</p>
         <div className="mt-2 flex items-center">
           <Button
             variant="outline"

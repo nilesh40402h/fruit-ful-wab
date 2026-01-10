@@ -3,6 +3,7 @@ export type Fruit = {
   name: string;
   description: string;
   price: number;
+  unit: 'kg' | 'dozen' | 'piece';
   stock: number;
   category: 'seasonal' | 'organic' | 'exotic';
   imageId: string;

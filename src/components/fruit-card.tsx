@@ -58,7 +58,7 @@ export function FruitCard({ fruit }: FruitCardProps) {
         </Link>
       </CardContent>
       <CardFooter className="p-4 flex justify-between items-center">
-        <p className="text-2xl font-bold font-headline">{formatPrice(fruit.price)}</p>
+        <p className="text-lg font-bold font-headline">{formatPrice(fruit.price, fruit.unit)}</p>
         <Button onClick={handleAddToCart} variant="outline">
           <ShoppingCart className="mr-2 h-4 w-4" />
           Add to Cart

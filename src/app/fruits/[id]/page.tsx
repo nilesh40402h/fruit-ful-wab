@@ -60,7 +60,7 @@ export default function FruitDetailPage({ params }: { params: { id: string } }) 
                 {fruit.stock > 0 ? `${fruit.stock} in stock` : 'Out of stock'}
             </p>
           </div>
-          <p className="text-2xl font-bold font-headline mb-4">{formatPrice(fruit.price)}</p>
+          <p className="text-2xl font-bold font-headline mb-4">{formatPrice(fruit.price, fruit.unit)}</p>
           <p className="text-lg text-muted-foreground mb-8">{fruit.description}</p>
           
           <div className="flex items-center gap-4">
