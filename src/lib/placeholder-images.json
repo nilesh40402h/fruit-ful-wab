@@ -39,13 +39,13 @@
     {
       "id": "pineapple-1",
       "description": "A whole pineapple on a colorful background.",
-      "imageUrl": "https://images.unsplash.com/photo-1550258987-190a2d41a8ba?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwaW5lYXBwbGV8ZW58MHx8fHwxNzY4Mjg2MDIwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1589820296156-2454bb8a6ad1?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
       "imageHint": "whole pineapple"
     },
     {
       "id": "kiwi-1",
       "description": "Sliced kiwi fruit.",
-      "imageUrl": "https://images.unsplash.com/photo-1585584114963-503344a118b5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxzbGljZWQlMjBraXdpfGVufDB8fHx8MTc2ODA0Nzk4NXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1618897996318-5a901fa6ca71?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxraXdpfGVufDB8fHx8MTc2ODMxODQ3Mnww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "sliced kiwi"
     },
     {
@@ -63,13 +63,13 @@
     {
       "id": "watermelon-1",
       "description": "A slice of watermelon.",
-      "imageUrl": "https://images.unsplash.com/photo-1563114669-1c736a3e635e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxzbGljZSUyMHdhdGVybWVsb258ZW58MHx8fHwxNzY4MDUzOTA1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1621583441131-c8c19079417c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHx3YXRlcm1lbG9ufGVufDB8fHx8MTc2ODMwODAyN3ww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "slice watermelon"
     },
     {
       "id": "guava-1",
       "description": "Fresh guavas on a plate.",
-      "imageUrl": "https://images.unsplash.com/photo-1603953580877-03317c8b090a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxmcmVzaCUyMGd1YXZhfGVufDB8fHx8MTc2ODI3ODQyNnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1643252562478-a69192e47228?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxndWF2YSUyMGZydWl0fGVufDB8fHx8MTc2ODMwODQwNHww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "fresh guava"
     }
   ]
