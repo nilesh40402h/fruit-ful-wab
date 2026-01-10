@@ -1,0 +1,23 @@
+export type Fruit = {
+  id: string;
+  name: string;
+  description: string;
+  price: number;
+  stock: number;
+  category: 'seasonal' | 'organic' | 'exotic';
+  imageId: string;
+  rating: number;
+  reviews: number;
+};
+
+export type Order = {
+  id: string;
+  date: string;
+  status: 'Processing' | 'Shipped' | 'Delivered' | 'Cancelled';
+  items: {
+    fruit: Fruit;
+    quantity: number;
+  }[];
+  total: number;
+  trackingNumber?: string;
+};

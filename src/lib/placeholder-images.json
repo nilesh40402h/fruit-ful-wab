@@ -1,3 +1,82 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-fruits",
+      "description": "A vibrant assortment of fresh fruits on a wooden table.",
+      "imageUrl": "https://images.unsplash.com/photo-1715941873083-4ea6926678dc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxhc3NvcnRlZCUyMGZydWl0c3xlbnwwfHx8fDE3NjgwNTM5MDV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "assorted fruits"
+    },
+    {
+      "id": "apple-1",
+      "description": "A fresh red apple.",
+      "imageUrl": "https://images.unsplash.com/photo-1439127989242-c3749a012eac?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxyZWQlMjBhcHBsZXxlbnwwfHx8fDE3NjgwMzY2MjF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "red apple"
+    },
+    {
+      "id": "banana-1",
+      "description": "A bunch of ripe bananas.",
+      "imageUrl": "https://images.unsplash.com/photo-1583525957858-1463306158b1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8cmlwZSUyMGJhbmFuYXN8ZW58MHx8fHwxNzY4MDQzODA2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "ripe bananas"
+    },
+    {
+      "id": "orange-1",
+      "description": "A juicy orange.",
+      "imageUrl": "https://images.unsplash.com/photo-1706215820570-e346b8e00c57?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxqdWljeSUyMG9yYW5nZXxlbnwwfHx8fDE3NjgwNTM5MDV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "juicy orange"
+    },
+    {
+      "id": "strawberry-1",
+      "description": "A basket of fresh strawberries.",
+      "imageUrl": "https://images.unsplash.com/photo-1622219773524-eaaa721c760d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxmcmVzaCUyMHN0cmF3YmVycmllc3xlbnwwfHx8fDE3NjgwMzY2MjF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "fresh strawberries"
+    },
+    {
+      "id": "mango-1",
+      "description": "A ripe mango.",
+      "imageUrl": "https://images.unsplash.com/photo-1622955658214-d05c1c6fcf84?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxyaXBlJTIwbWFuZ298ZW58MHx8fHwxNzY4MDQ2OTA4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "ripe mango"
+    },
+    {
+      "id": "pineapple-1",
+      "description": "A whole pineapple.",
+      "imageUrl": "https://images.unsplash.com/photo-1612819052787-618023ea329f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHx3aG9sZSUyMHBpbmVhcHBsZXxlbnwwfHx8fDE3NjgwNDY5MDh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "whole pineapple"
+    },
+    {
+      "id": "kiwi-1",
+      "description": "Sliced kiwi fruit.",
+      "imageUrl": "https://images.unsplash.com/photo-1608032643116-54b3f2d1407c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxzbGljZWQlMjBraXdpfGVufDB8fHx8MTc2ODA0Nzk4NXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "sliced kiwi"
+    },
+    {
+      "id": "dragonfruit-1",
+      "description": "A vibrant dragon fruit.",
+      "imageUrl": "https://images.unsplash.com/photo-1676630034199-ae499d5c4c1c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxkcmFnb24lMjBmcnVpdHxlbnwwfHx8fDE3NjgwNTM5MDV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "dragon fruit"
+    },
+    {
+      "id": "grapes-1",
+      "description": "A bunch of purple grapes.",
+      "imageUrl": "https://images.unsplash.com/photo-1599678695930-bfd6ad507037?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxwdXJwbGUlMjBncmFwZXN8ZW58MHx8fHwxNzY4MDUzOTA1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "purple grapes"
+    },
+    {
+      "id": "blueberry-1",
+      "description": "A bowl of fresh blueberries.",
+      "imageUrl": "https://images.unsplash.com/photo-1584459853781-6e4ed51deebf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxmcmVzaCUyMGJsdWViZXJyaWVzfGVufDB8fHx8MTc2ODA1MzkwNXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "fresh blueberries"
+    },
+    {
+      "id": "peach-1",
+      "description": "A ripe peach.",
+      "imageUrl": "https://images.unsplash.com/photo-1568584711611-4dfa4cd196f1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxyaXBlJTIwcGVhY2h8ZW58MHx8fHwxNzY4MDQ3OTg1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "ripe peach"
+    },
+    {
+      "id": "watermelon-1",
+      "description": "A slice of watermelon.",
+      "imageUrl": "https://images.unsplash.com/photo-1692024427699-394c2e19d101?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxzbGljZSUyMHdhdGVybWVsb258ZW58MHx8fHwxNzY4MDUzOTA1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "slice watermelon"
+    }
+  ]
 }
