@@ -45,7 +45,7 @@
     {
       "id": "kiwi-1",
       "description": "Sliced kiwi fruit.",
-      "imageUrl": "https://images.unsplash.com/photo-1608032643116-54b3f2d1407c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxzbGljZWQlMjBraXdpfGVufDB8fHx8MTc2ODA0Nzk4NXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1585584114963-503344a118b5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxzbGljZWQlMjBraXdpfGVufDB8fHx8MTc2ODA0Nzk4NXww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "sliced kiwi"
     },
     {
@@ -63,13 +63,13 @@
     {
       "id": "watermelon-1",
       "description": "A slice of watermelon.",
-      "imageUrl": "https://images.unsplash.com/photo-1692024427699-394c2e19d101?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxzbGljZSUyMHdhdGVybWVsb258ZW58MHx8fHwxNzY4MDUzOTA1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1563114669-1c736a3e635e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxzbGljZSUyMHdhdGVybWVsb258ZW58MHx8fHwxNzY4MDUzOTA1fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "slice watermelon"
     },
     {
       "id": "guava-1",
       "description": "Fresh guavas on a plate.",
-      "imageUrl": "https://images.unsplash.com/photo-1616651268463-a03553270914?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxmcmVzaCUyMGd1YXZhfGVufDB8fHx8MTc2ODI3ODQyNnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1603953580877-03317c8b090a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxmcmVzaCUyMGd1YXZhfGVufDB8fHx8MTc2ODI3ODQyNnww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "fresh guava"
     }
   ]
