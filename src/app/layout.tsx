@@ -6,7 +6,7 @@ import { Header } from '@/components/header';
 import { Footer } from '@/components/footer';
 
 export const metadata: Metadata = {
-  title: 'Fruit N Juicy',
+  title: 'Fresh N Juicy',
   description: 'Fresh and Juicy fruits delivered to your doorstep.',
 };
 

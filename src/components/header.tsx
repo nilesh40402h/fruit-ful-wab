@@ -9,7 +9,7 @@ export function Header() {
       <div className="container flex h-16 items-center">
         <Link href="/" className="mr-8 flex items-center space-x-2">
           <Leaf className="h-7 w-7 text-primary" />
-          <span className="font-bold font-headline text-3xl text-primary-foreground bg-primary px-2 py-1 rounded-md">Fruit N Juicy</span>
+          <span className="font-bold font-headline text-3xl text-primary-foreground bg-primary px-2 py-1 rounded-md">Fresh N Juicy</span>
         </Link>
         <nav className="hidden md:flex items-center space-x-6 text-base font-medium">
           <Link href="/fruits" className="transition-colors hover:text-primary">
