@@ -48,7 +48,11 @@ export function Cart() {
                   <span>Subtotal</span>
                   <span>{formatPrice(cartTotal)}</span>
                 </div>
-                <Button size="lg" className="w-full" disabled>Proceed to Checkout</Button>
+                <SheetTrigger asChild>
+                  <Button asChild size="lg" className="w-full">
+                    <Link href="/checkout">Proceed to Checkout</Link>
+                  </Button>
+                </SheetTrigger>
                 <SheetTrigger asChild>
                   <Button variant="outline" size="lg" className="w-full">Continue Shopping</Button>
                 </SheetTrigger>

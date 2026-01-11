@@ -18,6 +18,9 @@ export function Header() {
           <Link href="/orders" className="transition-colors hover:text-primary">
             My Orders
           </Link>
+          <Link href="/checkout" className="transition-colors hover:text-primary">
+            Checkout
+          </Link>
         </nav>
         <div className="flex flex-1 items-center justify-end space-x-4">
           <Cart />
