@@ -1,6 +1,6 @@
 'use client';
 
-import { useState } from 'react';
+import { useState, use } from 'react';
 import Image from 'next/image';
 import { notFound } from 'next/navigation';
 import { Minus, Plus, ShoppingCart, Star } from 'lucide-react';
@@ -17,7 +17,8 @@ import { Badge } from '@/components/ui/badge';
 export default function FruitDetailPage({ params }: { params: { id: string } }) {
   const [quantity, setQuantity] = useState(1);
   const { addToCart } = useAppContext();
-  const fruit = fruits.find((f) => f.id === params.id);
+  const resolvedParams = use(Promise.resolve(params));
+  const fruit = fruits.find((f) => f.id === resolvedParams.id);
 
   if (!fruit) {
     notFound();
