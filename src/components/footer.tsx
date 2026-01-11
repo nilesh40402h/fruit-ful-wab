@@ -7,10 +7,10 @@ export function Footer() {
         <div className="flex flex-col md:flex-row items-center justify-between">
           <div className="flex items-center space-x-2 mb-4 md:mb-0">
             <Leaf className="h-5 w-5 text-primary" />
-            <span className="font-bold font-headline text-xl">Fresh N Juicy</span>
+            <span className="font-bold font-headline text-xl">Fresh & Juicy</span>
           </div>
           <p className="text-sm text-muted-foreground">
-            &copy; {new Date().getFullYear()} Fresh N Juicy Inc. All rights reserved.
+            &copy; {new Date().getFullYear()} Fresh & Juicy Inc. All rights reserved.
           </p>
         </div>
       </div>
