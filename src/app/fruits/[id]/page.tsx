@@ -17,7 +17,7 @@ import { Badge } from '@/components/ui/badge';
 export default function FruitDetailPage({ params }: { params: { id: string } }) {
   const [quantity, setQuantity] = useState(1);
   const { addToCart } = useAppContext();
-  const resolvedParams = use(Promise.resolve(params));
+  const resolvedParams = use(params);
   const fruit = fruits.find((f) => f.id === resolvedParams.id);
 
   if (!fruit) {
