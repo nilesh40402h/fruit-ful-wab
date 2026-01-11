@@ -121,18 +121,6 @@ export const fruits: Fruit[] = [
     rating: 4.8,
     reviews: 112,
   },
-  {
-    id: '11',
-    name: 'Guava',
-    description: 'A tropical fruit with a unique sweet taste. Can be eaten fresh or used in juices and desserts.',
-    price: 60,
-    unit: 'kg',
-    stock: 90,
-    category: 'exotic',
-    imageId: 'guava-1',
-    rating: 4.6,
-    reviews: 78,
-  },
 ];
 
 export const orders: Order[] = [
