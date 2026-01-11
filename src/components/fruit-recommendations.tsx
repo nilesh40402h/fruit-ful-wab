@@ -10,6 +10,9 @@ import { Alert, AlertDescription, AlertTitle } from './ui/alert';
 // Mock data to simulate a user's past orders
 const mockOrderHistory = "5 Apples, 10 Bananas, 3 Oranges, 2 packs of Strawberries, 1 Pineapple";
 
+// This component will only be rendered if the API key is available.
+const isApiKeyAvailable = !!process.env.NEXT_PUBLIC_GEMINI_API_KEY;
+
 export function FruitRecommendations() {
   const [recommendations, setRecommendations] = useState<string | null>(null);
   const [loading, setLoading] = useState(false);
@@ -28,6 +31,11 @@ export function FruitRecommendations() {
     }
     setLoading(false);
   };
+
+  // If the API key is not set, don't render this component.
+  if (!isApiKeyAvailable) {
+    return null;
+  }
 
   return (
     <section className="py-16 md:py-24">
