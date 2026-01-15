@@ -10,6 +10,7 @@ import { Input } from '@/components/ui/input';
 import { Form, FormControl, FormField, FormItem, FormLabel, FormMessage } from '@/components/ui/form';
 import { useAppContext } from '@/context/app-context';
 import { useToast } from '@/hooks/use-toast';
+import { Separator } from './ui/separator';
 
 const addressSchema = z.object({
   name: z.string().min(2, { message: 'Name must be at least 2 characters.' }),
@@ -18,6 +19,9 @@ const addressSchema = z.object({
   state: z.string().min(2, { message: 'Please enter a valid state.' }),
   zip: z.string().regex(/^\d{5}$/, { message: 'Please enter a valid 5-digit zip code.' }),
   country: z.string().min(2, { message: 'Please enter a valid country.' }),
+  cardNumber: z.string().regex(/^\d{16}$/, { message: 'Please enter a valid 16-digit card number.' }),
+  expiryDate: z.string().regex(/^(0[1-9]|1[0-2])\/\d{2}$/, { message: 'Please use MM/YY format.' }),
+  cvc: z.string().regex(/^\d{3,4}$/, { message: 'Please enter a valid CVC.' }),
 });
 
 type AddressFormValues = z.infer<typeof addressSchema>;
@@ -36,6 +40,9 @@ export function CheckoutForm() {
       state: '',
       zip: '',
       country: 'USA',
+      cardNumber: '',
+      expiryDate: '',
+      cvc: '',
     },
   });
 
@@ -51,42 +58,17 @@ export function CheckoutForm() {
 
   return (
     <Form {...form}>
-      <form onSubmit={form.handleSubmit(onSubmit)} className="space-y-6">
-        <FormField
-          control={form.control}
-          name="name"
-          render={({ field }) => (
-            <FormItem>
-              <FormLabel>Full Name</FormLabel>
-              <FormControl>
-                <Input placeholder="John Doe" {...field} />
-              </FormControl>
-              <FormMessage />
-            </FormItem>
-          )}
-        />
-        <FormField
-          control={form.control}
-          name="address"
-          render={({ field }) => (
-            <FormItem>
-              <FormLabel>Street Address</FormLabel>
-              <FormControl>
-                <Input placeholder="123 Fruit Lane" {...field} />
-              </FormControl>
-              <FormMessage />
-            </FormItem>
-          )}
-        />
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+      <form onSubmit={form.handleSubmit(onSubmit)} className="space-y-8">
+        <div className="space-y-6">
+            <h3 className="text-xl font-semibold">Shipping Information</h3>
             <FormField
             control={form.control}
-            name="city"
+            name="name"
             render={({ field }) => (
                 <FormItem>
-                <FormLabel>City</FormLabel>
+                <FormLabel>Full Name</FormLabel>
                 <FormControl>
-                    <Input placeholder="Fruitville" {...field} />
+                    <Input placeholder="John Doe" {...field} />
                 </FormControl>
                 <FormMessage />
                 </FormItem>
@@ -94,45 +76,120 @@ export function CheckoutForm() {
             />
             <FormField
             control={form.control}
-            name="state"
+            name="address"
             render={({ field }) => (
                 <FormItem>
-                <FormLabel>State</FormLabel>
+                <FormLabel>Street Address</FormLabel>
                 <FormControl>
-                    <Input placeholder="California" {...field} />
+                    <Input placeholder="123 Fruit Lane" {...field} />
                 </FormControl>
                 <FormMessage />
                 </FormItem>
             )}
             />
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <FormField
+                control={form.control}
+                name="city"
+                render={({ field }) => (
+                    <FormItem>
+                    <FormLabel>City</FormLabel>
+                    <FormControl>
+                        <Input placeholder="Fruitville" {...field} />
+                    </FormControl>
+                    <FormMessage />
+                    </FormItem>
+                )}
+                />
+                <FormField
+                control={form.control}
+                name="state"
+                render={({ field }) => (
+                    <FormItem>
+                    <FormLabel>State</FormLabel>
+                    <FormControl>
+                        <Input placeholder="California" {...field} />
+                    </FormControl>
+                    <FormMessage />
+                    </FormItem>
+                )}
+                />
+            </div>
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <FormField
+                control={form.control}
+                name="zip"
+                render={({ field }) => (
+                    <FormItem>
+                    <FormLabel>Zip Code</FormLabel>
+                    <FormControl>
+                        <Input placeholder="90210" {...field} />
+                    </FormControl>
+                    <FormMessage />
+                    </FormItem>
+                )}
+                />
+                <FormField
+                control={form.control}
+                name="country"
+                render={({ field }) => (
+                    <FormItem>
+                    <FormLabel>Country</FormLabel>
+                    <FormControl>
+                        <Input placeholder="USA" {...field} />
+                    </FormControl>
+                    <FormMessage />
+                    </FormItem>
+                )}
+                />
+            </div>
         </div>
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-            <FormField
-            control={form.control}
-            name="zip"
-            render={({ field }) => (
-                <FormItem>
-                <FormLabel>Zip Code</FormLabel>
-                <FormControl>
-                    <Input placeholder="90210" {...field} />
-                </FormControl>
-                <FormMessage />
-                </FormItem>
-            )}
-            />
-            <FormField
-            control={form.control}
-            name="country"
-            render={({ field }) => (
-                <FormItem>
-                <FormLabel>Country</FormLabel>
-                <FormControl>
-                    <Input placeholder="USA" {...field} />
-                </FormControl>
-                <FormMessage />
-                </FormItem>
-            )}
-            />
+
+        <Separator />
+
+        <div className="space-y-6">
+            <h3 className="text-xl font-semibold">Payment Details</h3>
+             <FormField
+                control={form.control}
+                name="cardNumber"
+                render={({ field }) => (
+                    <FormItem>
+                    <FormLabel>Card Number</FormLabel>
+                    <FormControl>
+                        <Input placeholder="**** **** **** ****" {...field} />
+                    </FormControl>
+                    <FormMessage />
+                    </FormItem>
+                )}
+                />
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <FormField
+                    control={form.control}
+                    name="expiryDate"
+                    render={({ field }) => (
+                        <FormItem>
+                        <FormLabel>Expiry Date</FormLabel>
+                        <FormControl>
+                            <Input placeholder="MM/YY" {...field} />
+                        </FormControl>
+                        <FormMessage />
+                        </FormItem>
+                    )}
+                />
+                <FormField
+                    control={form.control}
+                    name="cvc"
+                    render={({ field }) => (
+                        <FormItem>
+                        <FormLabel>CVC</FormLabel>
+                        <FormControl>
+                            <Input placeholder="123" {...field} />
+                        </FormControl>
+                        <FormMessage />
+                        </FormItem>
+                    )}
+                />
+            </div>
         </div>
         
         <Button type="submit" className="w-full" size="lg">
