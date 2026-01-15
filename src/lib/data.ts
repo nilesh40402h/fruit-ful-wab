@@ -98,18 +98,6 @@ export const fruits: Fruit[] = [
     reviews: 92,
   },
   {
-    id: '9',
-    name: 'Grapes',
-    description: 'Deep purple grapes with a classic, rich grape flavor. Perfect for eating fresh or making juice.',
-    price: 80,
-    unit: 'kg',
-    stock: 75,
-    category: 'seasonal',
-    imageId: 'grapes-1',
-    rating: 4.7,
-    reviews: 54,
-  },
-  {
     id: '10',
     name: 'Watermelon',
     description: 'Juicy and refreshing, the perfect summer treat. Great for hydration and packed with vitamins.',

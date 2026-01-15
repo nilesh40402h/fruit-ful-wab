@@ -55,12 +55,6 @@
       "imageHint": "dragonfruit"
     },
     {
-      "id": "grapes-1",
-      "description": "A bunch of purple grapes on the vine.",
-      "imageUrl": "https://images.unsplash.com/photo-1596363505729-4190a9506133?q=80&w=1964&auto=format&fit=crop",
-      "imageHint": "grapes"
-    },
-    {
       "id": "watermelon-1",
       "description": "A bright red slice of juicy watermelon.",
       "imageUrl": "https://images.unsplash.com/photo-1621052608799-a0a6933c24b2?q=80&w=1887&auto=format&fit=crop",
