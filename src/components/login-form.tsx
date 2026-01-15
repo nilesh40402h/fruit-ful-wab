@@ -1,13 +1,27 @@
 'use client';
 
 import Link from "next/link";
+import { useRouter } from "next/navigation";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
+import { useToast } from "@/hooks/use-toast";
 
 export function LoginForm() {
+  const router = useRouter();
+  const { toast } = useToast();
+
+  const handleSubmit = (e: React.FormEvent<HTMLFormElement>) => {
+    e.preventDefault();
+    toast({
+      title: "Logged In!",
+      description: "Welcome back.",
+    });
+    router.push('/');
+  };
+
   return (
-    <div className="grid gap-4">
+    <form onSubmit={handleSubmit} className="grid gap-4">
       <div className="grid gap-2">
         <Label htmlFor="email">Email</Label>
         <Input
@@ -29,7 +43,7 @@ export function LoginForm() {
       <Button type="submit" className="w-full">
         Login
       </Button>
-      <Button variant="outline" className="w-full">
+      <Button variant="outline" className="w-full" type="button">
         Login with Google
       </Button>
       <div className="mt-4 text-center text-sm">
@@ -38,6 +52,6 @@ export function LoginForm() {
           Sign up
         </Link>
       </div>
-    </div>
+    </form>
   );
 }

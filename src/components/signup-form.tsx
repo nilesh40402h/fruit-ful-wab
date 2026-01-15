@@ -1,13 +1,27 @@
 'use client';
 
 import Link from "next/link";
+import { useRouter } from "next/navigation";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
+import { useToast } from "@/hooks/use-toast";
 
 export function SignUpForm() {
+  const router = useRouter();
+  const { toast } = useToast();
+
+  const handleSubmit = (e: React.FormEvent<HTMLFormElement>) => {
+    e.preventDefault();
+    toast({
+      title: "Account Created!",
+      description: "You have been successfully signed up.",
+    });
+    router.push('/login');
+  };
+
   return (
-    <div className="grid gap-4">
+    <form onSubmit={handleSubmit} className="grid gap-4">
        <div className="grid gap-2">
         <Label htmlFor="name">Name</Label>
         <Input id="name" placeholder="John Doe" required />
@@ -34,6 +48,6 @@ export function SignUpForm() {
           Login
         </Link>
       </div>
-    </div>
+    </form>
   );
 }
