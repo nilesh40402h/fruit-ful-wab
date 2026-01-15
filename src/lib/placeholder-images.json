@@ -65,6 +65,24 @@
       "description": "A bright red slice of juicy watermelon.",
       "imageUrl": "https://images.unsplash.com/photo-1621052608799-a0a6933c24b2?q=80&w=1887&auto=format&fit=crop",
       "imageHint": "watermelon"
+    },
+    {
+      "id": "guava-1",
+      "description": "A pair of whole guavas, with one sliced in half to show the pink interior.",
+      "imageUrl": "https://images.unsplash.com/photo-1600658831309-5d5c64c31278?q=80&w=1939&auto=format&fit=crop",
+      "imageHint": "guava"
+    },
+    {
+      "id": "custard-apple-1",
+      "description": "A custard apple sitting on a wooden surface, with another one cut open.",
+      "imageUrl": "https://images.unsplash.com/photo-1647437882243-09857958f26a?q=80&w=1887&auto=format&fit=crop",
+      "imageHint": "custard apple"
+    },
+    {
+      "id": "papaya-1",
+      "description": "A papaya sliced open to reveal its bright orange flesh and black seeds.",
+      "imageUrl": "https://images.unsplash.com/photo-1601135312359-73893a46a5b3?q=80&w=1964&auto=format&fit=crop",
+      "imageHint": "papaya"
     }
   ]
 }
