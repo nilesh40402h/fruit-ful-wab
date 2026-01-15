@@ -15,7 +15,7 @@
     {
       "id": "banana-1",
       "description": "A bunch of ripe bananas against a yellow background.",
-      "imageUrl": "https://images.unsplash.com/photo-1587132137056-bfbf0166836e?q=80&w=1886&auto=format&fit=crop",
+      "imageUrl": "https://images.unsplash.com/photo-1593280443077-ae46e0100ad1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxiYW5hbmF8ZW58MHx8fHwxNzY4NDQ0MTk1fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "banana"
     },
     {
@@ -49,12 +49,6 @@
       "imageHint": "kiwi"
     },
     {
-      "id": "dragonfruit-1",
-      "description": "A vibrant, sliced dragon fruit.",
-      "imageUrl": "https://images.unsplash.com/photo-1517282009859-f000ec3b26fe?q=80&w=1974&auto=format&fit=crop",
-      "imageHint": "dragonfruit"
-    },
-    {
       "id": "watermelon-1",
       "description": "A bright red slice of juicy watermelon.",
       "imageUrl": "https://images.unsplash.com/photo-1621052608799-a0a6933c24b2?q=80&w=1887&auto=format&fit=crop",
@@ -74,9 +68,9 @@
     },
     {
       "id": "papaya-1",
-      "description": "A papaya sliced open to reveal its bright orange flesh and black seeds.",
-      "imageUrl": "https://images.unsplash.com/photo-1601135312359-73893a46a5b3?q=80&w=1964&auto=format&fit=crop",
-      "imageHint": "papaya"
+      "description": "A vibrant, sliced dragon fruit.",
+      "imageUrl": "https://images.unsplash.com/photo-1517282009859-f000ec3b26fe?q=80&w=1974&auto=format&fit=crop",
+      "imageHint": "dragonfruit"
     }
   ]
 }

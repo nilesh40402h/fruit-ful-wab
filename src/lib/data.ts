@@ -86,18 +86,6 @@ export const fruits: Fruit[] = [
     reviews: 65,
   },
   {
-    id: '8',
-    name: 'Dragon Fruit',
-    description: 'A visually stunning fruit with a mild, sweet flavor reminiscent of pear and kiwi. Rich in antioxidants.',
-    price: 60,
-    unit: 'kg',
-    stock: 30,
-    category: 'exotic',
-    imageId: 'dragonfruit-1',
-    rating: 4.6,
-    reviews: 92,
-  },
-  {
     id: '10',
     name: 'Watermelon',
     description: 'Juicy and refreshing, the perfect summer treat. Great for hydration and packed with vitamins.',
@@ -177,8 +165,7 @@ export const orders: Order[] = [
         items: [
             { fruit: fruits[4], quantity: 2 },
             { fruit: fruits[5], quantity: 1 },
-            { fruit: fruits[7], quantity: 3 },
         ],
-        total: (fruits[4].price * 2) + (fruits[5].price * 1) + (fruits[7].price * 3),
+        total: (fruits[4].price * 2) + (fruits[5].price * 1),
     }
 ];
