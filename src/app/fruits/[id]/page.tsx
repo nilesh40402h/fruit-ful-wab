@@ -6,7 +6,6 @@ import { notFound } from 'next/navigation';
 import { Minus, Plus, ShoppingCart, Star } from 'lucide-react';
 
 import { fruits } from '@/lib/data';
-import { PlaceHolderImages } from '@/lib/placeholder-images';
 import { formatPrice } from '@/lib/utils';
 import { useAppContext } from '@/context/app-context';
 import { Button } from '@/components/ui/button';
@@ -24,8 +23,6 @@ export default function FruitDetailPage({ params }: { params: { id: string } }) 
     notFound();
   }
 
-  const fruitImage = PlaceHolderImages.find((p) => p.id === fruit.imageId);
-
   const handleAddToCart = () => {
     addToCart(fruit, quantity);
     setQuantity(1);
@@ -35,11 +32,11 @@ export default function FruitDetailPage({ params }: { params: { id: string } }) 
     <div className="container mx-auto py-12">
       <div className="grid md:grid-cols-2 gap-8 lg:gap-16">
         <div className="relative aspect-square rounded-lg overflow-hidden shadow-lg">
-          {fruitImage ? (
+          {fruit.imageUrl ? (
             <Image
-              src={fruitImage.imageUrl}
+              src={fruit.imageUrl}
               alt={fruit.name}
-              data-ai-hint={fruitImage.imageHint}
+              data-ai-hint={fruit.imageHint}
               fill
               className="object-cover"
             />

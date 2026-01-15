@@ -5,7 +5,6 @@ import Link from 'next/link';
 import { Minus, Plus, Trash2 } from 'lucide-react';
 import type { CartItem as CartItemType } from '@/context/app-context';
 import { useAppContext } from '@/context/app-context';
-import { PlaceHolderImages } from '@/lib/placeholder-images';
 import { formatPrice } from '@/lib/utils';
 import { Button } from './ui/button';
 import { Input } from './ui/input';
@@ -16,16 +15,15 @@ interface CartItemProps {
 
 export function CartItem({ item }: CartItemProps) {
   const { updateQuantity, removeFromCart } = useAppContext();
-  const fruitImage = PlaceHolderImages.find((p) => p.id === item.fruit.imageId);
 
   return (
     <div className="flex items-center gap-4">
       <div className="relative h-20 w-20 overflow-hidden rounded-md">
-        {fruitImage ? (
+        {item.fruit.imageUrl ? (
             <Image
-                src={fruitImage.imageUrl}
+                src={item.fruit.imageUrl}
                 alt={item.fruit.name}
-                data-ai-hint={fruitImage.imageHint}
+                data-ai-hint={item.fruit.imageHint}
                 fill
                 className="object-cover"
             />

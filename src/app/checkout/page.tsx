@@ -7,9 +7,9 @@ import { Separator } from '@/components/ui/separator';
 import { formatPrice } from '@/lib/utils';
 import { CheckoutForm } from '@/components/checkout-form';
 import Image from 'next/image';
-import { PlaceHolderImages } from '@/lib/placeholder-images';
 import { useRouter } from 'next/navigation';
 import { useEffect } from 'react';
+import { fruits } from '@/lib/data';
 
 export default function CheckoutPage() {
   const { cart, getCartTotal } = useAppContext();
@@ -48,13 +48,13 @@ export default function CheckoutPage() {
                 <CardContent className="p-6">
                     <div className="space-y-4">
                         {cart.map(item => {
-                            const fruitImage = PlaceHolderImages.find(p => p.id === item.fruit.imageId);
+                            const fruit = fruits.find(f => f.id === item.fruit.id);
                             return (
                                 <div key={item.fruit.id} className="flex items-center justify-between">
                                     <div className="flex items-center gap-4">
                                         <div className="relative h-16 w-16 overflow-hidden rounded-md">
-                                          {fruitImage ? (
-                                            <Image src={fruitImage.imageUrl} alt={item.fruit.name} fill className="object-cover" />
+                                          {fruit && fruit.imageUrl ? (
+                                            <Image src={fruit.imageUrl} alt={item.fruit.name} fill className="object-cover" />
                                           ) : (
                                             <div className="h-full w-full bg-secondary"/>
                                           )}

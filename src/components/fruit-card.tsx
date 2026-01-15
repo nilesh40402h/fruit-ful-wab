@@ -4,7 +4,6 @@ import Image from 'next/image';
 import Link from 'next/link';
 import { ShoppingCart, Star } from 'lucide-react';
 import type { Fruit } from '@/lib/types';
-import { PlaceHolderImages } from '@/lib/placeholder-images';
 import { formatPrice } from '@/lib/utils';
 import { useAppContext } from '@/context/app-context';
 import { Badge } from '@/components/ui/badge';
@@ -17,7 +16,6 @@ interface FruitCardProps {
 
 export function FruitCard({ fruit }: FruitCardProps) {
   const { addToCart } = useAppContext();
-  const fruitImage = PlaceHolderImages.find((p) => p.id === fruit.imageId);
 
   const handleAddToCart = (e: React.MouseEvent<HTMLButtonElement>) => {
     e.preventDefault();
@@ -29,11 +27,11 @@ export function FruitCard({ fruit }: FruitCardProps) {
       <CardHeader className="p-0">
         <Link href={`/fruits/${fruit.id}`} className="block">
           <div className="relative aspect-video">
-            {fruitImage ? (
+            {fruit.imageUrl ? (
                 <Image
-                    src={fruitImage.imageUrl}
+                    src={fruit.imageUrl}
                     alt={fruit.name}
-                    data-ai-hint={fruitImage.imageHint}
+                    data-ai-hint={fruit.imageHint}
                     fill
                     className="object-cover"
                 />
