@@ -44,9 +44,9 @@
     },
     {
       "id": "kiwi-1",
-      "description": "Sliced kiwi fruit against a bright background.",
-      "imageUrl": "https://images.unsplash.com/photo-1585058229413-447a8a70f7d0?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
-      "imageHint": "kiwi"
+      "description": "A whole kiwi next to a sliced one, showcasing the vibrant green interior.",
+      "imageUrl": "https://images.unsplash.com/photo-1618897996318-5a901fa6ca71?q=80&w=1964&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "imageHint": "sliced kiwi"
     },
     {
       "id": "dragonfruit-1",
@@ -62,9 +62,9 @@
     },
     {
       "id": "watermelon-1",
-      "description": "Slices of watermelon on a wooden board.",
-      "imageUrl": "https://images.unsplash.com/photo-1621041234954-a7f920d9e4a3?q=80&w=1974&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
-      "imageHint": "sliced watermelon"
+      "description": "A bright red slice of juicy watermelon.",
+      "imageUrl": "https://images.unsplash.com/photo-1563202128-912150373b53?q=80&w=1974&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "imageHint": "watermelon slice"
     }
   ]
 }
