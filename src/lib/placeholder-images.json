@@ -53,12 +53,6 @@
       "description": "A bright red slice of juicy watermelon.",
       "imageUrl": "https://images.unsplash.com/photo-1587049352846-4a222e784d38?q=80&w=1964&auto=format&fit=crop",
       "imageHint": "watermelon"
-    },
-    {
-      "id": "papaya-1",
-      "description": "A vibrant, sliced papaya.",
-      "imageUrl": "https://images.unsplash.com/photo-1520428135832-3a5a782a5c43?q=80&w=1964&auto=format&fit=crop",
-      "imageHint": "papaya"
     }
   ]
 }
