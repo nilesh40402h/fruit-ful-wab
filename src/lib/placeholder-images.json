@@ -3,67 +3,67 @@
     {
       "id": "hero-fruits",
       "description": "A vibrant assortment of fresh fruits on a wooden table.",
-      "imageUrl": "https://images.unsplash.com/photo-1574352277063-de499b4739d1?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3",
+      "imageUrl": "https://images.unsplash.com/photo-1590779033100-9f60a05a013d?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3",
       "imageHint": "fruits"
     },
     {
       "id": "apple-1",
       "description": "A fresh red apple with water droplets.",
-      "imageUrl": "https://images.unsplash.com/photo-1579613832125-5d34a132586b?q=80&w=1964&auto=format&fit=crop&ixlib=rb-4.0.3",
+      "imageUrl": "https://images.unsplash.com/photo-1560806887-1e4cd0b6cbd6?q=80&w=1974&auto=format&fit=crop&ixlib=rb-4.0.3",
       "imageHint": "apple"
     },
     {
       "id": "banana-1",
       "description": "A bunch of ripe bananas against a yellow background.",
-      "imageUrl": "https://images.unsplash.com/photo-1587132137056-bfbf0166836e?q=80&w=1886&auto=format&fit=crop&ixlib=rb-4.0.3",
+      "imageUrl": "https://images.unsplash.com/photo-1528825870111-13b632495b59?q=80&w=1965&auto=format&fit=crop&ixlib=rb-4.0.3",
       "imageHint": "banana"
     },
     {
       "id": "orange-1",
       "description": "A juicy, sliced orange.",
-      "imageUrl": "https://images.unsplash.com/photo-1557800636-894a64c1696f?q=80&w=1965&auto=format&fit=crop&ixlib=rb-4.0.3",
+      "imageUrl": "https://images.unsplash.com/photo-1547514701-42782101795e?q=80&w=1887&auto=format&fit=crop&ixlib=rb-4.0.3",
       "imageHint": "orange"
     },
     {
       "id": "strawberry-1",
       "description": "A bowl of fresh, bright red strawberries.",
-      "imageUrl": "https://images.unsplash.com/photo-1578985545062-69928b1d9587?q=80&w=1987&auto=format&fit=crop&ixlib=rb-4.0.3",
+      "imageUrl": "https://images.unsplash.com/photo-1595475206295-6e64a6c62453?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3",
       "imageHint": "strawberry"
     },
     {
       "id": "mango-1",
       "description": "A ripe, sliced mango.",
-      "imageUrl": "https://images.unsplash.com/photo-1591073113125-e46713c829ed?q=80&w=1974&auto=format&fit=crop&ixlib=rb-4.0.3",
+      "imageUrl": "https://images.unsplash.com/photo-1605342413728-44d9f7af06a1?q=80&w=1974&auto=format&fit=crop&ixlib=rb-4.0.3",
       "imageHint": "mango"
     },
     {
       "id": "pineapple-1",
       "description": "A whole pineapple on a colorful background.",
-      "imageUrl": "https://images.unsplash.com/photo-1601055813359-19e4f3a466d3?q=80&w=1964&auto=format&fit=crop&ixlib=rb-4.0.3",
+      "imageUrl": "https://images.unsplash.com/photo-1588346132532-6a8946149b6c?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3",
       "imageHint": "pineapple"
     },
     {
       "id": "kiwi-1",
       "description": "A whole kiwi next to a sliced one, showcasing the vibrant green interior.",
-      "imageUrl": "https://images.unsplash.com/photo-1585059248562-2c21c60a4422?q=80&w=1964&auto=format&fit=crop&ixlib=rb-4.0.3",
+      "imageUrl": "https://images.unsplash.com/photo-1616699394136-16091b4c3445?q=80&w=1931&auto=format&fit=crop&ixlib=rb-4.0.3",
       "imageHint": "kiwi"
     },
     {
       "id": "dragonfruit-1",
       "description": "A vibrant, sliced dragon fruit.",
-      "imageUrl": "https://images.unsplash.com/photo-1517726335438-d675b0a88b50?q=80&w=1966&auto=format&fit=crop&ixlib=rb-4.0.3",
+      "imageUrl": "https://images.unsplash.com/photo-1542487258-220b457f4951?q=80&w=1964&auto=format&fit=crop&ixlib=rb-4.0.3",
       "imageHint": "dragonfruit"
     },
     {
       "id": "grapes-1",
       "description": "A bunch of purple grapes on the vine.",
-      "imageUrl": "https://images.unsplash.com/photo-1533584063854-ea848c6b7385?q=80&w=1974&auto=format&fit=crop&ixlib=rb-4.0.3",
+      "imageUrl": "https://images.unsplash.com/photo-1601289133431-a27b1b38c29d?q=80&w=1887&auto=format&fit=crop&ixlib=rb-4.0.3",
       "imageHint": "grapes"
     },
     {
       "id": "watermelon-1",
       "description": "A bright red slice of juicy watermelon.",
-      "imageUrl": "https://images.unsplash.com/photo-1621043336592-38f385c279a3?q=80&w=1974&auto=format&fit=crop&ixlib=rb-4.0.3",
+      "imageUrl": "https://images.unsplash.com/photo-1589984662646-e7b2e4962f18?q=80&w=1974&auto=format&fit=crop&ixlib=rb-4.0.3",
       "imageHint": "watermelon"
     }
   ]
