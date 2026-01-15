@@ -9,61 +9,61 @@
     {
       "id": "apple-1",
       "description": "A fresh red apple with water droplets.",
-      "imageUrl": "https://images.unsplash.com/photo-1560806887-1e4cd0b6cbd6?q=80&w=1974&auto=format&fit=crop",
+      "imageUrl": "https://images.unsplash.com/photo-1570913149827-d2ac84ab3f9a?q=80&w=2070&auto=format&fit=crop",
       "imageHint": "apple"
     },
     {
       "id": "banana-1",
       "description": "A bunch of ripe bananas against a yellow background.",
-      "imageUrl": "https://images.unsplash.com/photo-1543253729-6513c202094c?q=80&w=1887&auto=format&fit=crop",
+      "imageUrl": "https://images.unsplash.com/photo-1587132137056-bfbf0166836e?q=80&w=1886&auto=format&fit=crop",
       "imageHint": "banana"
     },
     {
       "id": "orange-1",
       "description": "A juicy, sliced orange.",
-      "imageUrl": "https://images.unsplash.com/photo-1582979512210-99b6a53386f9?q=80&w=1887&auto=format&fit=crop",
+      "imageUrl": "https://images.unsplash.com/photo-1547514701-42782101795e?q=80&w=1887&auto=format&fit=crop",
       "imageHint": "orange"
     },
     {
       "id": "strawberry-1",
       "description": "A bowl of fresh, bright red strawberries.",
-      "imageUrl": "https://images.unsplash.com/photo-1601004890684-d8cbf643f5f2?q=80&w=1915&auto=format&fit=crop",
+      "imageUrl": "https://images.unsplash.com/photo-1588600958822-d5b9a8a37993?q=80&w=1964&auto=format&fit=crop",
       "imageHint": "strawberry"
     },
     {
       "id": "mango-1",
       "description": "A ripe, sliced mango.",
-      "imageUrl": "https://images.unsplash.com/photo-1554795808-3231c32711cf?q=80&w=1964&auto=format&fit=crop",
+      "imageUrl": "https://images.unsplash.com/photo-1605342413728-44d9f7af06a1?q=80&w=1974&auto=format&fit=crop",
       "imageHint": "mango"
     },
     {
       "id": "pineapple-1",
       "description": "A whole pineapple on a colorful background.",
-      "imageUrl": "https://images.unsplash.com/photo-1589820296156-2454bb4a6ad3?q=80&w=1887&auto=format&fit=crop",
+      "imageUrl": "https://images.unsplash.com/photo-1550258987-190a2d41a8ba?q=80&w=1887&auto=format&fit=crop",
       "imageHint": "pineapple"
     },
     {
       "id": "kiwi-1",
       "description": "A whole kiwi next to a sliced one, showcasing the vibrant green interior.",
-      "imageUrl": "https://images.unsplash.com/photo-1627738459429-c884394038a3?q=80&w=1887&auto=format&fit=crop",
+      "imageUrl": "https://images.unsplash.com/photo-1618897996318-5a901fa6ca71?q=80&w=1964&auto=format&fit=crop",
       "imageHint": "kiwi"
     },
     {
       "id": "dragonfruit-1",
       "description": "A vibrant, sliced dragon fruit.",
-      "imageUrl": "https://images.unsplash.com/photo-1533231040158-49e0a0a57494?q=80&w=1887&auto=format&fit=crop",
+      "imageUrl": "https://images.unsplash.com/photo-1605342413728-44d9f7af06a1?q=80&w=1974&auto=format&fit=crop",
       "imageHint": "dragonfruit"
     },
     {
       "id": "grapes-1",
       "description": "A bunch of purple grapes on the vine.",
-      "imageUrl": "https://images.unsplash.com/photo-1601258419684-2a62e38c7f99?q=80&w=1887&auto=format&fit=crop",
+      "imageUrl": "https://images.unsplash.com/photo-1596399778233-a8c6a6f6f364?q=80&w=1974&auto=format&fit=crop",
       "imageHint": "grapes"
     },
     {
       "id": "watermelon-1",
       "description": "A bright red slice of juicy watermelon.",
-      "imageUrl": "https://images.unsplash.com/photo-1595834823849-514d24a91942?q=80&w=1887&auto=format&fit=crop",
+      "imageUrl": "https://images.unsplash.com/photo-1621052608799-a0a6933c24b2?q=80&w=1887&auto=format&fit=crop",
       "imageHint": "watermelon"
     }
   ]
