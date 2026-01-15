@@ -122,7 +122,7 @@ export const fruits: Fruit[] = [
     stock: 35,
     category: 'seasonal',
     imageId: 'papaya-1',
-    imageUrl: 'https://images.unsplash.com/photo-1520428135832-3a5a782a5c43?q=80&w=1964&auto=format&fit=crop',
+    imageUrl: 'https://images.unsplash.com/photo-1517282009859-f000ec3b9627?q=80&w=1964&auto=format&fit=crop',
     imageHint: 'papaya',
     rating: 4.5,
     reviews: 82,
