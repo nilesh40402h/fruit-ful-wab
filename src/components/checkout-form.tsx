@@ -18,7 +18,7 @@ const addressSchema = z.object({
   address: z.string().min(5, { message: 'Please enter a valid address.' }),
   city: z.string().min(2, { message: 'Please enter a valid city.' }),
   state: z.string().min(2, { message: 'Please enter a valid state.' }),
-  zip: z.string().regex(/^\d{5}$/, { message: 'Please enter a valid 5-digit zip code.' }),
+  zip: z.string().regex(/^\d{6}$/, { message: 'Please enter a valid 6-digit zip code.' }),
   country: z.string().min(2, { message: 'Please enter a valid country.' }),
   cardNumber: z.string().regex(/^\d{16}$/, { message: 'Please enter a valid 16-digit card number.' }),
   expiryDate: z.string().regex(/^(0[1-9]|1[0-2])\/\d{2}$/, { message: 'Please use MM/YY format.' }),
@@ -40,7 +40,7 @@ export function CheckoutForm() {
       city: '',
       state: '',
       zip: '',
-      country: 'USA',
+      country: 'India',
       cardNumber: '',
       expiryDate: '',
       cvc: '',
@@ -96,7 +96,7 @@ export function CheckoutForm() {
                     <FormItem>
                     <FormLabel>City</FormLabel>
                     <FormControl>
-                        <Input placeholder="Fruitville" {...field} />
+                        <Input placeholder="Mumbai" {...field} />
                     </FormControl>
                     <FormMessage />
                     </FormItem>
@@ -109,7 +109,7 @@ export function CheckoutForm() {
                     <FormItem>
                     <FormLabel>State</FormLabel>
                     <FormControl>
-                        <Input placeholder="California" {...field} />
+                        <Input placeholder="Maharashtra" {...field} />
                     </FormControl>
                     <FormMessage />
                     </FormItem>
@@ -124,7 +124,7 @@ export function CheckoutForm() {
                     <FormItem>
                     <FormLabel>Zip Code</FormLabel>
                     <FormControl>
-                        <Input placeholder="90210" {...field} />
+                        <Input placeholder="400001" {...field} />
                     </FormControl>
                     <FormMessage />
                     </FormItem>
@@ -137,7 +137,7 @@ export function CheckoutForm() {
                     <FormItem>
                     <FormLabel>Country</FormLabel>
                     <FormControl>
-                        <Input placeholder="USA" {...field} />
+                        <Input placeholder="India" {...field} />
                     </FormControl>
                     <FormMessage />
                     </FormItem>
