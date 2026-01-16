@@ -1,3 +1,4 @@
+
 import {
   Table,
   TableBody,
@@ -9,6 +10,7 @@ import {
 import { Badge } from "@/components/ui/badge";
 import { orders } from "@/lib/data";
 import { formatPrice } from "@/lib/utils";
+import { format } from "date-fns";
 
 export default function OrdersPage() {
   const getStatusVariant = (status: string) => {
@@ -49,7 +51,7 @@ export default function OrdersPage() {
             {orders.map((order) => (
               <TableRow key={order.id}>
                 <TableCell className="font-medium">{order.id}</TableCell>
-                <TableCell>{new Date(order.date).toLocaleDateString()}</TableCell>
+                <TableCell>{format(new Date(order.date), 'PP')}</TableCell>
                 <TableCell>
                   <Badge variant={getStatusVariant(order.status) as any}>{order.status}</Badge>
                 </TableCell>

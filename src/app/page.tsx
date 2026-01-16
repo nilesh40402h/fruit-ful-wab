@@ -1,14 +1,18 @@
+
 import Image from 'next/image';
 import Link from 'next/link';
 import { Button } from '@/components/ui/button';
 import { fruits } from '@/lib/data';
 import { FruitCard } from '@/components/fruit-card';
-import { PlaceHolderImages } from '@/lib/placeholder-images';
 import { FruitRecommendations } from '@/components/fruit-recommendations';
 
 export default function Home() {
   const featuredFruits = fruits.slice(0, 6);
-  const heroImage = PlaceHolderImages.find(p => p.id === 'hero-fruits');
+  const heroImage = {
+    imageUrl: "https://images.unsplash.com/photo-1594261899534-0351336e60b3?q=80&w=2070&auto=format&fit=crop",
+    description: "A vibrant assortment of fresh fruits on a wooden table.",
+    imageHint: "fruits"
+  };
 
   return (
     <div className="flex flex-col">
