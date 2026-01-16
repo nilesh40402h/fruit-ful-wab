@@ -39,7 +39,7 @@ export const AppProvider = ({ children }: { children: ReactNode }) => {
     });
     toast({
       title: "Added to cart",
-      description: `${quantity} x ${fruit.name}`,
+      description: `${quantity} ${fruit.unit} x ${fruit.name}`,
     });
   }, [toast]);
 

@@ -61,7 +61,7 @@ export default function CheckoutPage() {
                                         </div>
                                         <div>
                                             <p className="font-semibold">{item.fruit.name}</p>
-                                            <p className="text-sm text-muted-foreground">Quantity: {item.quantity}</p>
+                                            <p className="text-sm text-muted-foreground">Quantity: {item.quantity} {item.fruit.unit}</p>
                                         </div>
                                     </div>
                                     <p className="font-semibold">{formatPrice(item.fruit.price * item.quantity)}</p>

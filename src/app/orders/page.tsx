@@ -54,7 +54,7 @@ export default function OrdersPage() {
                   <Badge variant={getStatusVariant(order.status) as any}>{order.status}</Badge>
                 </TableCell>
                 <TableCell>
-                  {order.items.map(item => `${item.quantity}x ${item.fruit.name}`).join(', ')}
+                  {order.items.map(item => `${item.quantity} ${item.fruit.unit} x ${item.fruit.name}`).join(', ')}
                 </TableCell>
                 <TableCell className="text-right">{formatPrice(order.total)}</TableCell>
               </TableRow>
