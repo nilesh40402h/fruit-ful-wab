@@ -7,7 +7,7 @@ import { FruitCard } from '@/components/fruit-card';
 import { FruitRecommendations } from '@/components/fruit-recommendations';
 
 export default function Home() {
-  const featuredFruits = fruits.slice(0, 6);
+  const featuredFruits = fruits.slice(0, 4);
   const heroImage = {
     imageUrl: "https://images.unsplash.com/photo-1594261899534-0351336e60b3?q=80&w=2070&auto=format&fit=crop",
     description: "A vibrant assortment of fresh fruits on a wooden table.",
@@ -17,8 +17,7 @@ export default function Home() {
   return (
     <div className="flex flex-col">
       <section className="relative w-full h-[60vh] md:h-[70vh] text-white">
-        {heroImage && (
-          <Image
+        <Image
             src={heroImage.imageUrl}
             alt={heroImage.description}
             data-ai-hint={heroImage.imageHint}
@@ -26,7 +25,6 @@ export default function Home() {
             className="object-cover"
             priority
           />
-        )}
         <div className="absolute inset-0 bg-black/50" />
         <div className="relative container mx-auto h-full flex flex-col items-center justify-center text-center">
           <h1 className="font-headline text-5xl md:text-7xl font-bold tracking-tight">
