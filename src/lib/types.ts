@@ -8,7 +8,6 @@ export type Fruit = {
   category: 'seasonal' | 'organic' | 'exotic';
   imageId: string;
   imageUrl: string;
-  imageHint: string;
   rating: number;
   reviews: number;
 };

@@ -23,7 +23,6 @@ export function CartItem({ item }: CartItemProps) {
             <Image
                 src={item.fruit.imageUrl}
                 alt={item.fruit.name}
-                data-ai-hint={item.fruit.imageHint}
                 fill
                 className="object-cover"
             />

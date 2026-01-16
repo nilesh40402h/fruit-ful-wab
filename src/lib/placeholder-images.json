@@ -3,56 +3,47 @@
     {
       "id": "hero-fruits",
       "description": "A bowl of fresh fruit salad.",
-      "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?q=80&w=2070&auto=format&fit=crop",
-      "imageHint": "fruit salad"
+      "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?q=80&w=2070&auto=format&fit=crop"
     },
     {
       "id": "apple-1",
       "description": "A fresh red apple with water droplets.",
-      "imageUrl": "https://images.unsplash.com/photo-1560806887-1e4cd0b6cbd6?q=80&w=1964&auto=format&fit=crop",
-      "imageHint": "apple"
+      "imageUrl": "https://images.unsplash.com/photo-1560806887-1e4cd0b6cbd6?q=80&w=1964&auto=format&fit=crop"
     },
     {
       "id": "banana-1",
       "description": "A bunch of ripe bananas against a yellow background.",
-      "imageUrl": "https://images.unsplash.com/photo-1603833665858-e61d17a86224?q=80&w=1964&auto=format&fit=crop",
-      "imageHint": "banana"
+      "imageUrl": "https://images.unsplash.com/photo-1603833665858-e61d17a86224?q=80&w=1964&auto=format&fit=crop"
     },
     {
       "id": "orange-1",
       "description": "A juicy, sliced orange.",
-      "imageUrl": "https://images.unsplash.com/photo-1547514701-42782101795e?q=80&w=1887&auto=format&fit=crop",
-      "imageHint": "orange"
+      "imageUrl": "https://images.unsplash.com/photo-1547514701-42782101795e?q=80&w=1887&auto=format&fit=crop"
     },
     {
       "id": "strawberry-1",
       "description": "A close-up of a bunch of fresh, red strawberries.",
-      "imageUrl": "https://images.unsplash.com/photo-1587393855524-087f83d95bc9?q=80&w=1964&auto=format&fit=crop",
-      "imageHint": "strawberry"
+      "imageUrl": "https://images.unsplash.com/photo-1587393855524-087f83d95bc9?q=80&w=1964&auto=format&fit=crop"
     },
     {
       "id": "mango-1",
       "description": "A ripe, sliced mango.",
-      "imageUrl": "https://images.unsplash.com/photo-1601493700631-2b16ec4b4716?q=80&w=1964&auto=format&fit=crop",
-      "imageHint": "mango"
+      "imageUrl": "https://images.unsplash.com/photo-1601493700631-2b16ec4b4716?q=80&w=1964&auto=format&fit=crop"
     },
     {
       "id": "pineapple-1",
       "description": "A whole pineapple on a colorful background.",
-      "imageUrl": "https://images.unsplash.com/photo-1550258987-190a2d41a8ba?q=80&w=1887&auto=format&fit=crop",
-      "imageHint": "pineapple"
+      "imageUrl": "https://images.unsplash.com/photo-1550258987-190a2d41a8ba?q=80&w=1887&auto=format&fit=crop"
     },
     {
       "id": "kiwi-1",
       "description": "A whole kiwi next to a sliced one, showcasing the vibrant green interior.",
-      "imageUrl": "https://images.unsplash.com/photo-1618897996318-5a901fa6ca71?q=80&w=1964&auto=format&fit=crop",
-      "imageHint": "kiwi"
+      "imageUrl": "https://images.unsplash.com/photo-1618897996318-5a901fa6ca71?q=80&w=1964&auto=format&fit=crop"
     },
     {
       "id": "watermelon-1",
       "description": "A bright red slice of juicy watermelon.",
-      "imageUrl": "https://images.unsplash.com/photo-1587049352846-4a222e784d38?q=80&w=1964&auto=format&fit=crop",
-      "imageHint": "watermelon"
+      "imageUrl": "https://images.unsplash.com/photo-1587049352846-4a222e784d38?q=80&w=1964&auto=format&fit=crop"
     }
   ]
 }

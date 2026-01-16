@@ -31,7 +31,6 @@ export function FruitCard({ fruit }: FruitCardProps) {
                 <Image
                     src={fruit.imageUrl}
                     alt={fruit.name}
-                    data-ai-hint={fruit.imageHint}
                     fill
                     className="object-cover"
                 />

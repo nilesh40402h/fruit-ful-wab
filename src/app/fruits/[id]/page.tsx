@@ -35,7 +35,6 @@ export default function FruitDetailPage({ params }: { params: { id: string } }) 
             <Image
               src={fruit.imageUrl}
               alt={fruit.name}
-              data-ai-hint={fruit.imageHint}
               fill
               className="object-cover"
             />

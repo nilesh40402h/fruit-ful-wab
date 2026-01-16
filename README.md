@@ -1,4 +1,4 @@
-# welcome to the project 
+# Welcome to your project
 
 This is a NextJS starter.
 

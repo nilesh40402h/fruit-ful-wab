@@ -4,7 +4,6 @@ import Link from 'next/link';
 import { Button } from '@/components/ui/button';
 import { fruits } from '@/lib/data';
 import { FruitCard } from '@/components/fruit-card';
-import { FruitRecommendations } from '@/components/fruit-recommendations';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
 
 export default function Home() {
@@ -18,7 +17,6 @@ export default function Home() {
           <Image
             src={heroImage.imageUrl}
             alt={heroImage.description}
-            data-ai-hint={heroImage.imageHint}
             fill
             className="object-cover"
             priority
@@ -52,8 +50,6 @@ export default function Home() {
         </div>
       </section>
       
-      <FruitRecommendations />
-
     </div>
   );
 }
